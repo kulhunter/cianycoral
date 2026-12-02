@@ -7,7 +7,7 @@ window.CatalogApp = (() => {
   const FORMAT_OPTIONS = [
     { id: 'postal', label: 'Postal', short: 'Postal · $2.000', price: '$2.000', note: 'Promo 3×$5.000 · 6×$10.000' },
     { id: 'postal_sobre', label: 'Postal con sobre', short: 'c/Sobre · $2.500', price: '$2.500', note: 'Incluye sobre · suma a promo' },
-    { id: 'cuadro_postal', label: 'Cuadro tamaño postal', short: 'Cuadro postal · $8.000', price: '$8.000', note: 'Enmarcado tamaño postal' },
+    { id: 'cuadro_postal', label: 'Cuadro tamaño postal', short: 'Cuadro postal · $6.500', price: '$6.500', note: 'Enmarcado tamaño postal' },
     { id: 'lamina_21x30', label: 'Formato 21×30 solo papel', short: '21×30 papel · $4.500', price: '$4.500', note: 'Lámina clásica 21×30 cm' },
     { id: 'cuadro_21x30', label: 'Cuadro 21×30 con marco', short: 'Cuadro 21×30 · $10.000', price: '$10.000', note: 'Enmarcado clásico 21×30 cm' }
   ];
