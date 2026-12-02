@@ -7,7 +7,7 @@ window.CartApp = (() => {
   const FORMATS = Object.freeze({
     postal: Object.freeze({ id: 'postal', name: 'Postal', price: 2000, isPostal: true, freeShip: true }),
     postal_sobre: Object.freeze({ id: 'postal_sobre', name: 'Postal con sobre', price: 2500, isPostal: true, freeShip: true }),
-    cuadro_postal: Object.freeze({ id: 'cuadro_postal', name: 'Cuadro tamaño postal', price: 8000, isPostal: false, freeShip: false }),
+    cuadro_postal: Object.freeze({ id: 'cuadro_postal', name: 'Cuadro tamaño postal', price: 6500, isPostal: false, freeShip: false }),
     lamina_21x30: Object.freeze({ id: 'lamina_21x30', name: '21×30 solo papel', price: 4500, isPostal: false, freeShip: false }),
     cuadro_21x30: Object.freeze({ id: 'cuadro_21x30', name: 'Cuadro 21×30 con marco', price: 10000, isPostal: false, freeShip: false })
   });
